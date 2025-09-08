@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # The Ultimate Spring Boot Course
 
 This repository contains the starter project for Part 2 of my Spring Boot course:
@@ -17,3 +18,7 @@ git clone https://github.com/mosh-hamedani/spring-api-starter
 
 cd spring-api
 ```
+=======
+# store_app
+Web store app 
+>>>>>>> a26bcbe4c6ff28f3e5d5ef2e800237d85a1e5405
