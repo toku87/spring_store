@@ -1,6 +1,7 @@
 package com.lukascode.store.entities;
 
 import jakarta.persistence.*;
+import lombok.Data;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
@@ -12,6 +13,7 @@ import java.util.Set;
 @Setter
 @NoArgsConstructor
 @Entity
+@Data
 @Table(name = "categories")
 public class Category {
     @Id
